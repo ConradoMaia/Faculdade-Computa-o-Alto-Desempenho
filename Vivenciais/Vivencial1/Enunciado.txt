@@ -1,0 +1,12 @@
+Crie um programa em C que realize a análise da média mensal de temperaturas de acordo com os dados armazenados em um conjunto de arquivos. A leitura e análise dos dados deverá ser realizada de forma paralela através de threads.
+
+Utilize os arquivos fornecidos para realização do exercício. Cada arquivo contém as leituras de temperatura ao longo de um mês, com uma leitura por linha.
+O programa deverá imprimir a média observada em cada mês em sua saída.
+O programa também deverá calcular a média anual através do uso de uma variável compartilhada entre as threads.
+Para simplificar a sincronização entre as threads, podem ser utilizadas variáveis globais como áreas de memória compartilhada.
+O link abaixo disponibiliza os arquivos de temperatura e um código de exemplo em C que realiza a leitura dos arquivos e calcula a média sem utilizar Threads.
+
+Código de exemplo no Replit
+
+O código está disponível no Replit (https://replit.com/@DoktorStoffel/ClimateAverage?v=1), uma ferramenta online para desenvolvimento de código. Sugere-se que esta ferramenta seja utilizada para a realização da tarefa. Caso o aluno queira, também é possível realizá-la utilizando as ferramentas instaladas em sua própria máquina. Neste caso, sugere-se a utilização de um ambiente Linux.
+
